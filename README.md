@@ -23,9 +23,9 @@ Frontend/Full-Stack Engineer with 6+ years of commercial focus on **Angular, Nod
 ---
 
 ### 🛠️ Core Technology Stack
-
+  
 <p align="left">
-  <strong>Frontend Engineering:</strong><br>
+  <strong>Frontend Engineering:</strong><br>><br>
   <a href="https://angular.dev" target="_blank" rel="noreferrer"><img src="./skills-logos/angular-icon.svg" alt="Angular" width="40" height="40"/></a> &nbsp;
   <a href="https://rxjs.dev" target="_blank" rel="noreferrer"><img src="./skills-logos/rxjs-1.svg" alt="RxJS" width="40" height="40"/></a> &nbsp;
   <a href="https://ngrx.io" target="_blank" rel="noreferrer"><img src="./skills-logos/ngrx.png" alt="NgRX" width="40" height="40"/></a> &nbsp;
@@ -37,7 +37,7 @@ Frontend/Full-Stack Engineer with 6+ years of commercial focus on **Angular, Nod
 </p>
 
 <p align="left">
-  <strong>Backend, Databases & Security:</strong><br>
+  <strong>Backend, Databases & Security:</strong><br><br>
   <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="./skills-logos/Node.svg" alt="Node.js" height="40" /></a> &nbsp;
   <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="./skills-logos/express2.png" alt="Express" height="40" /></a> &nbsp;
   <a href="https://nestjs.com" target="_blank" rel="noreferrer"><img src="./skills-logos/nestJs.png" alt="NestJS" height="40" /></a> &nbsp;
