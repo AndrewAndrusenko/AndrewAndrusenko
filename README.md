@@ -28,6 +28,8 @@ Frontend/Full-Stack Engineer with 6+ years of commercial focus on **Angular, Nod
   <strong>Frontend Engineering:</strong><br>
   <a href="https://angular.dev" target="_blank" rel="noreferrer"><img src="./skills-logos/angular-icon.svg" alt="Angular" width="40" height="40"/></a> &nbsp;
   <a href="https://rxjs.dev" target="_blank" rel="noreferrer"><img src="./skills-logos/rxjs-1.svg" alt="RxJS" width="40" height="40"/></a> &nbsp;
+  <a href="https://ngrx.io" target="_blank" rel="noreferrer"><img src="./skills-logos/ngrx.png" alt="NgRX" width="40" height="40"/></a> &nbsp;
+  <a href="https://native-federation.com" target="_blank" rel="noreferrer"><img src="./skills-logos/nf.png" alt="Native_Federation" width="40" height="40"/></a> &nbsp;
   <a href="https://konvajs.org" target="_blank" rel="noreferrer"><img src="./skills-logos/konva.png" alt="Konva.js" height="40" /></a> &nbsp;
   <a href="https://eclipse.dev" target="_blank" rel="noreferrer"><img src="./skills-logos/elk2.png" alt="ELK" height="40" /></a> &nbsp;
   <a href="https://apache.org" target="_blank" rel="noreferrer"><img src="./skills-logos/echarts-logo.png" alt="ECharts" height="40" /></a> &nbsp;
