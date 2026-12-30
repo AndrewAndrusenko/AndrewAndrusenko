@@ -8,10 +8,7 @@
 ---
 
 ### 💻 Engineering Profile
-I am a performance-focused Full-Stack Engineer with an extensive background in the financial sector (including operations automation at **BNP Paribas** and infrastructure deployment at **Renaissance Investment Management**). I specialize in bridging deep financial domain logic with production-grade, highly secure software systems. 
-
-*   **Core Architectural Focus:** Real-time data streaming (WebSockets), reactive state management (Advanced RxJS semaphores), enterprise database isolation (PostgreSQL RLS), and lightweight infrastructure containerization.
-*   **Performance Metrics:** Achieved up to **6.5x frontend bundle reduction** via Brotli/lazy loading and optimized Docker footprint by **cutting image sizes from 1.44 GB to 300 MB**.
+Frontend/Full-Stack Engineer with 6+ years of commercial focus on **Angular, Node.js, and PostgreSQL** ecosystems. Specializing in **FinTech, business workflow automation, and building efficient data pipelines for real-time applications, performance optimization.** Strong expertise in architecting applications from production-grade, highly secure UIs to heavy database schemas (PostgreSQL). Experienced in **managing real-time data streaming (WebSockets/RxJS)** and **building custom interactive graphics using Konva.js, Elk, and Dagre for complex system configurations**. Comfortable taking full ownership of features and delivering production-ready, testable code.
 
 ---
 
